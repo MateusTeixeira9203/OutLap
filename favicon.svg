@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <!-- Símbolo provisório da Outlap (v5). Para trocar, mude só os dois desenhos abaixo: vale para o site e para o ícone da aba.
+       favicon.svg = ícone (fundo limão) · favicon.svg#claro = sobre fundo claro · favicon.svg#escuro = sobre fundo escuro -->
+  <style>
+    .fundo { fill: #D9F23C; }
+    .peca-a, .peca-b { fill: #12160B; }
+    .simbolo { transform: translate(1.4px, 1.4px) scale(.82); }
+    #claro:target ~ .fundo, #escuro:target ~ .fundo { display: none; }
+    #claro:target ~ .simbolo, #escuro:target ~ .simbolo { transform: none; }
+    #escuro:target ~ .simbolo .peca-a { fill: #F7F9EC; }
+    #escuro:target ~ .simbolo .peca-b { fill: #D9F23C; }
+  </style>
+  <g id="claro"/>
+  <g id="escuro"/>
+  <rect class="fundo" width="16" height="16" rx="3.5"/>
+  <g class="simbolo">
+    <path class="peca-a" d="M5.34 14.3A6.6 6.6 0 1 1 11.84 3.04L9.85 5.42A3.5 3.5 0 1 0 6.4 11.39z"/>
+    <path class="peca-b" d="M14.18 4.3A7.6 7.6 0 0 1 13.9 12.35L11.33 10.62A4.5 4.5 0 0 0 11.5 5.85z"/>
+  </g>
+</svg>
