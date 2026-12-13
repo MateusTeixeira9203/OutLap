@@ -66,42 +66,44 @@ img, svg { display: block; }
 
 /* Topo: escuro, com o título na pista. */
 .hero { background: var(--ink); color: var(--bone); }
-.hero-stage { position: relative; display: flex; align-items: center; min-height: clamp(660px, calc(100svh - 64px), 960px); overflow: clip; }
-.hero-copy { padding-block: 150px 96px; }
-.hero-title { position: relative; z-index: 0; font: 800 clamp(64px, min(9vw, 15vh), 150px)/.94 var(--display); letter-spacing: -.045em; margin-bottom: .78em; }
+.hero-stage { position: relative; display: flex; align-items: center; min-height: clamp(660px, 100svh, 960px); overflow: clip; }
+.hero-copy { padding-block: 140px 96px; }
+.hero-title { position: relative; z-index: 0; font: 800 clamp(64px, min(9vw, 15vh), 150px)/.94 var(--display); letter-spacing: -.045em; margin-bottom: 1.2em; }
 .hero-subtitle { max-width: 30ch; color: var(--sand); font-size: 21px; font-weight: 500; line-height: 1.5; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
 
 /* A pista: ancorada no fim de "curva." (100 unidades do desenho = 1em do título). */
 .track-anchor { position: relative; display: inline-block; width: 0; height: 0; }
-.track { position: absolute; z-index: -1; left: -10em; top: -1em; width: 24em; height: 31em; overflow: visible; pointer-events: none; }
+.track { position: absolute; z-index: -1; left: -10em; top: -1em; width: 36em; height: 31em; overflow: visible; pointer-events: none; }
 .track path { fill: none; }
-.road { stroke: url(#fade-d); stroke-width: 44; }
-.curb-base { stroke: var(--olive); stroke-width: 9; }
-.curb-stripe { stroke: var(--bone); stroke-width: 9; stroke-dasharray: 14 14; }
-.norm { stroke: url(#fade-dash); stroke-width: 3; stroke-dasharray: 12 16; opacity: .45; }
-.line { stroke: var(--lime); stroke-width: 12; }
-.line-glow { stroke: var(--lime); stroke-width: 44; opacity: .1; }
-
-/* Faixa limão do pé do topo. Parada (sem JavaScript, com menos movimento ou no celular): uma lista só, quebrando em linhas. */
-.ticker { position: relative; z-index: 3; background: var(--lime); color: var(--ink); }
-.ticker-window { overflow: hidden; }
-.ticker-toggle { display: none; }
-.ticker-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 0; padding: 20px; list-style: none; }
-.ticker-list + .ticker-list { display: none; }
-.ticker-list li { display: flex; align-items: center; font: 700 16px/1.3 var(--display); letter-spacing: -.02em; white-space: nowrap; }
-.ticker-list li::after { content: ""; flex: none; width: 8px; height: 8px; margin-inline: 16px; border-radius: 50%; background: var(--ink); }
-.ticker-list li:last-child::after { display: none; }
+.bend-m { display: none; }
+.bend-d .road { stroke: url(#fade-d); stroke-width: 96; }
+.bend-m .road { stroke: url(#fade-m); stroke-width: 80; }
+.curb-base { stroke: var(--olive); stroke-width: 14; }
+.curb-stripe { stroke: var(--bone); stroke-width: 14; stroke-dasharray: 22 22; }
+.bend-m .curb-base, .bend-m .curb-stripe { stroke-width: 12; stroke-dasharray: 18 18; }
+.bend-m .curb-base { stroke-dasharray: none; }
+.norm { stroke: url(#fade-dash); stroke-width: 4; stroke-dasharray: 18 26; opacity: .45; }
+.line { stroke: var(--lime); stroke-width: 18; }
+.line-glow { stroke: var(--lime); stroke-width: 60; opacity: .25; }
+.bend-m .norm { stroke: url(#fade-dash-m); }
+/* a ponta acesa só existe na animação de entrada */
+.head { display: none; }
+.head-halo { stroke: var(--lime); stroke-width: 70; opacity: .55; stroke-linecap: round; stroke-dasharray: .16 2; }
+.head-trail { stroke: #F1FFA6; stroke-width: 8; opacity: .7; stroke-linecap: round; stroke-dasharray: .08 2; }
+.head-core { stroke: #fff; stroke-width: 14; stroke-linecap: round; stroke-dasharray: .02 2; }
 
 /* Seções */
 .section { padding-block: 128px; }
 .section-title { max-width: 900px; margin-bottom: 64px; font: 800 clamp(36px, 4.1vw, 58px)/1.08 var(--display); letter-spacing: -.045em; }
 .hl { background: linear-gradient(var(--lime), var(--lime)) 0 88% / 100% .3em no-repeat; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 
-/* Quem somos: uma frase só, o nome. */
-.statement { max-width: 1100px; }
-.statement { font: 700 clamp(28px, 3.3vw, 46px)/1.25 var(--display); letter-spacing: -.035em; text-wrap: pretty; }
-.about-inner > p { max-width: 560px; margin-top: 32px; color: var(--olive); font-size: 20px; font-weight: 500; }
+/* Quem somos: uma frase com atitude; a origem do nome vem pequena, como nota de dicionário. */
+.manifesto { font: 800 clamp(40px, 6.2vw, 96px)/1.02 var(--display); letter-spacing: -.05em; }
+.manifesto-quiet { color: var(--olive); }
+.name-note { max-width: 460px; margin-top: 48px; padding-top: 16px; border-top: 2px solid var(--ink); color: var(--olive); font-size: 16px; line-height: 1.55; }
+.note-term { color: var(--ink); font: 700 15px/1 var(--display); letter-spacing: -.02em; }
+.note-kind { font-style: italic; }
 
 /* Grid de largada: cada produto numa posição, com a marca pintada no chão em volta do topo do cartão. */
 .grid { background: var(--soft); }
@@ -175,7 +177,10 @@ img, svg { display: block; }
 @keyframes rise { from { opacity: 0; transform: translateY(28px); } }
 @keyframes draw { from { stroke-dashoffset: 1.01; } to { stroke-dashoffset: 0; } }
 @keyframes fade-in { from { opacity: 0; } }
-@keyframes ticker-run { to { transform: translateX(-50%); } }
+/* a ponta de comprimento c fica sempre na frente do traço: começa em c + .01 e termina em c - 1 */
+@keyframes head-halo { from { stroke-dashoffset: .17; } to { stroke-dashoffset: -.84; } }
+@keyframes head-trail { from { stroke-dashoffset: .09; } to { stroke-dashoffset: -.92; } }
+@keyframes head-core { from { stroke-dashoffset: .03; } to { stroke-dashoffset: -.98; } }
 
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
@@ -185,25 +190,14 @@ img, svg { display: block; }
   .js .road { stroke-dasharray: 1 2; animation: draw .9s cubic-bezier(.45, 0, .3, 1) .25s both; }
   .js .curb { animation: fade-in .5s ease .8s both; }
   .js .norm { animation: fade-in .6s ease .9s both; }
-  .js .line, .js .line-glow { stroke-dasharray: 1 2; animation: draw 1s cubic-bezier(.6, 0, .8, .5) 1s both; }
+  .js .line { stroke-dasharray: 1 2; animation: draw 1.1s cubic-bezier(.6, 0, .8, .5) 1s both; }
+  .js .line-glow { animation: fade-in .8s ease 1.9s both; }
+  .js .head { display: inline; animation: 1.1s cubic-bezier(.6, 0, .8, .5) 1s both; }
+  .js .head-halo { animation-name: head-halo; }
+  .js .head-trail { animation-name: head-trail; }
+  .js .head-core { animation-name: head-core; }
   .js .hero-subtitle { animation: rise .7s ease-out .5s both; }
   .js .hero-actions { animation: rise .7s ease-out .65s both; }
-
-  /* Faixa: corre numa linha só, com botão de pausa na ponta. */
-  .js .ticker { display: flex; }
-  .js .ticker-window { flex: 1; min-width: 0; }
-  .js .ticker-track { display: flex; width: max-content; animation: ticker-run 40s linear infinite; }
-  .js .ticker.is-paused .ticker-track { animation-play-state: paused; }
-  .js .ticker-list { flex-wrap: nowrap; padding: 21px 0; }
-  .js .ticker-list + .ticker-list { display: flex; }
-  .js .ticker-list li { font-size: 20px; line-height: 1; }
-  .js .ticker-list li::after { width: 10px; height: 10px; margin-inline: 30px; }
-  .js .ticker-list li:last-child::after { display: block; }
-  .js .ticker-toggle { display: grid; place-items: center; flex: none; width: 56px; min-height: 44px; padding: 0; border: 0; border-left: 1px solid rgba(18, 22, 11, .25); background: transparent; color: var(--ink); cursor: pointer; }
-  .js .ticker-toggle:focus-visible { outline: 3px solid var(--ink); outline-offset: -5px; box-shadow: none !important; }
-  .ticker-toggle svg { fill: currentColor; }
-  .ticker-toggle .icon-play, .is-paused .ticker-toggle .icon-pause { display: none; }
-  .is-paused .ticker-toggle .icon-play { display: inline; }
 
   /* Entrada simples de cada bloco ao rolar. */
   .js .reveal { opacity: 0; translate: 0 30px; transition: opacity .7s ease, translate .7s cubic-bezier(.2, .8, .2, 1); }
@@ -249,11 +243,6 @@ img, svg { display: block; }
   .js .process-list.is-visible::before, .js .process-list:focus-within::before { transform: scaleX(1); }
 }
 
-/* passar o mouse pausa só onde há mouse; no toque, quem manda é o botão */
-@media (hover: hover) and (prefers-reduced-motion: no-preference) {
-  .js .ticker-window:hover .ticker-track { animation-play-state: paused; }
-}
-
 /* Menu fixo no computador: o que recebe foco não fica escondido atrás dele, e as âncoras de seção seguem no topo. */
 @media (min-width: 901px) {
   html { scroll-padding-top: 100px; }
@@ -286,9 +275,10 @@ img, svg { display: block; }
 
   .hero-stage { min-height: 0; }
   .hero-copy { padding-block: 128px 64px; }
-  .hero-title { font-size: clamp(44px, 15vw, 104px); margin-bottom: 2.3em; }
-  /* no celular a pista desce menos e some antes do texto */
-  .road { stroke: url(#fade-m); }
+  .hero-title { font-size: clamp(44px, 15vw, 104px); margin-bottom: 2.5em; }
+  /* no celular a curva é mais fechada, desce pela borda e some antes dos botões */
+  .bend-d { display: none; }
+  .bend-m { display: inline; }
   .hero-subtitle { font-size: 18px; }
   .hero-actions { margin-top: 26px; gap: 10px; }
 
@@ -310,23 +300,13 @@ img, svg { display: block; }
 }
 
 @media (max-width: 600px) {
-  /* No celular a faixa fica parada: a lista inteira, quebrando em linhas, sem botão. */
-  .js .ticker { display: block; }
-  .js .ticker-track { width: auto; animation: none; }
-  .js .ticker-list { flex-wrap: wrap; padding: 18px 16px; }
-  .js .ticker-list + .ticker-list, .js .ticker-toggle { display: none; }
-  .js .ticker-list li { font-size: 15px; line-height: 1.3; }
-  .js .ticker-list li::after { width: 7px; height: 7px; margin-inline: 12px; }
-  .js .ticker-list li:last-child::after { display: none; }
-  .ticker-list li::after { margin-inline: 12px; }
-
   .hero-actions { flex-direction: column; }
   .hero-actions .button { width: 100%; }
 
   .section { padding-block: 80px; }
   .section-title { font-size: clamp(28px, 8.4vw, 35px); margin-bottom: 36px; }
-  .statement { font-size: clamp(22px, 6.6vw, 28px); }
-  .about-inner > p { font-size: 18px; margin-top: 24px; }
+  .manifesto { font-size: clamp(30px, 10vw, 44px); }
+  .name-note { margin-top: 36px; font-size: 15px; }
   .start-grid { padding-inline: 10px; }
   .car { padding: 12px 12px 20px; }
   .car::before { left: -10px; right: -10px; }

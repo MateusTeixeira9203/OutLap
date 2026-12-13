@@ -57,20 +57,38 @@
         <div class="container hero-copy">
           <!-- Fora da curva: o título está na pista. Depois do ponto final, a pista faz a curva (com zebra e o tracejado de quem segue o padrão);
                a linha limão, que é a Outlab, segue reta e sai da tela. O desenho mede em "em", então acompanha o título em qualquer tela. -->
-          <h1 id="hero-title" class="hero-title">Software<br>fora da<br>curva.<span class="track-anchor" aria-hidden="true"><svg class="track" viewBox="-1000 -100 2400 3100" focusable="false">
+          <h1 id="hero-title" class="hero-title">Software<br>fora da<br>curva.<span class="track-anchor" aria-hidden="true"><svg class="track" viewBox="-1000 -100 3600 3100" focusable="false">
             <defs>
-              <linearGradient id="fade-d" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="900"><stop offset="0" stop-color="#232A17"/><stop offset="1" stop-color="#232A17" stop-opacity="0"/></linearGradient>
-              <linearGradient id="fade-m" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="420"><stop offset="0" stop-color="#232A17"/><stop offset="1" stop-color="#232A17" stop-opacity="0"/></linearGradient>
-              <linearGradient id="fade-dash" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="700"><stop offset="0" stop-color="#F7F9EC"/><stop offset="1" stop-color="#F7F9EC" stop-opacity="0"/></linearGradient>
+              <linearGradient id="fade-d" gradientUnits="userSpaceOnUse" x1="0" y1="380" x2="0" y2="1000"><stop offset="0" stop-color="#262E18"/><stop offset="1" stop-color="#262E18" stop-opacity="0"/></linearGradient>
+              <linearGradient id="fade-m" gradientUnits="userSpaceOnUse" x1="0" y1="230" x2="0" y2="430"><stop offset="0" stop-color="#262E18"/><stop offset="1" stop-color="#262E18" stop-opacity="0"/></linearGradient>
+              <linearGradient id="fade-dash" gradientUnits="userSpaceOnUse" x1="0" y1="300" x2="0" y2="900"><stop offset="0" stop-color="#F7F9EC"/><stop offset="1" stop-color="#F7F9EC" stop-opacity="0"/></linearGradient>
+              <linearGradient id="fade-dash-m" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="400"><stop offset="0" stop-color="#F7F9EC"/><stop offset="1" stop-color="#F7F9EC" stop-opacity="0"/></linearGradient>
+              <filter id="soft" filterUnits="userSpaceOnUse" x="-1200" y="-150" width="4000" height="420"><feGaussianBlur stdDeviation="16"/></filter>
             </defs>
-            <path class="road" pathLength="1" d="M-1000 30H40A220 220 0 0 1 260 250V3000"/>
-            <g class="curb">
-              <path class="curb-base" d="M40 58A192 192 0 0 1 232 250"/>
-              <path class="curb-stripe" d="M40 58A192 192 0 0 1 232 250"/>
+            <!-- computador: curva aberta, que toma o canto de baixo à direita -->
+            <g class="bend bend-d">
+              <path class="road" pathLength="1" d="M-1000 58H40A520 520 0 0 1 560 578V3000"/>
+              <g class="curb">
+                <path class="curb-base" d="M40 113A465 465 0 0 1 505 578"/>
+                <path class="curb-stripe" d="M40 113A465 465 0 0 1 505 578"/>
+              </g>
+              <path class="norm" d="M40 58A520 520 0 0 1 560 578V3000"/>
             </g>
-            <path class="norm" d="M40 30A220 220 0 0 1 260 250V3000"/>
-            <path class="line-glow" pathLength="1" d="M-1000 30H1400"/>
-            <path class="line" pathLength="1" d="M-1000 30H1400"/>
+            <!-- celular: curva mais fechada, para caber na tela -->
+            <g class="bend bend-m">
+              <path class="road" pathLength="1" d="M-1000 58H40A180 180 0 0 1 220 238V3000"/>
+              <g class="curb">
+                <path class="curb-base" d="M40 125A133 133 0 0 1 173 258"/>
+                <path class="curb-stripe" d="M40 125A133 133 0 0 1 173 258"/>
+              </g>
+              <path class="norm" d="M40 58A180 180 0 0 1 220 238V3000"/>
+            </g>
+            <!-- a Outlab: segue reta. Na entrada, uma ponta acesa corre na frente, como um carro. -->
+            <path class="line-glow" filter="url(#soft)" d="M-1000 58H2600"/>
+            <path class="line" pathLength="1" d="M-1000 58H2600"/>
+            <path class="head head-halo" filter="url(#soft)" pathLength="1" d="M-1000 58H2600"/>
+            <path class="head head-trail" pathLength="1" d="M-1000 58H2600"/>
+            <path class="head head-core" pathLength="1" d="M-1000 58H2600"/>
           </svg></span></h1>
           <p class="hero-subtitle">Automações, sistemas, apps, sites e agentes de IA, feitos do zero para a rotina do seu negócio.</p>
           <div class="hero-actions">
@@ -79,34 +97,12 @@
           </div>
         </div>
       </div>
-
-      <div class="ticker">
-        <div class="ticker-window">
-          <div class="ticker-track">
-            <ul class="ticker-list" aria-label="O que a Outlab faz">
-              <li>Automações</li><li>Sistemas e SaaS</li><li>Apps</li><li>Sites</li><li>Agentes de IA</li>
-            </ul>
-            <ul class="ticker-list" aria-hidden="true">
-              <li>Automações</li><li>Sistemas e SaaS</li><li>Apps</li><li>Sites</li><li>Agentes de IA</li>
-            </ul>
-            <ul class="ticker-list" aria-hidden="true">
-              <li>Automações</li><li>Sistemas e SaaS</li><li>Apps</li><li>Sites</li><li>Agentes de IA</li>
-            </ul>
-            <ul class="ticker-list" aria-hidden="true">
-              <li>Automações</li><li>Sistemas e SaaS</li><li>Apps</li><li>Sites</li><li>Agentes de IA</li>
-            </ul>
-          </div>
-        </div>
-        <button class="ticker-toggle" type="button" aria-label="Pausar a faixa">
-          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path class="icon-pause" d="M3.5 2.5h3v11h-3zM9.5 2.5h3v11h-3z"/><path class="icon-play" d="M4 2.5 13.5 8 4 13.5z"/></svg>
-        </button>
-      </div>
     </section>
 
     <section class="section about" id="quem-somos" aria-label="Quem somos">
       <div class="container about-inner reveal">
-        <h2 class="statement">Outlab vem de <span class="hl">out lap</span>, a volta em que o carro deixa o box e ganha a pista. E de fora da curva: o traçado que escapa do padrão.</h2>
-        <p>Por isso nada sai de um modelo pronto. Cada solução parte de como o seu negócio funciona.</p>
+        <h2 class="manifesto"><span class="manifesto-quiet">Todo mundo faz a curva.</span><br><span class="hl">A gente sai dela.</span></h2>
+        <p class="name-note"><span class="note-term">out lap</span> <span class="note-kind">(inglês)</span> a volta em que o carro deixa o box e ganha a pista. Daí vem o nome Outlab.</p>
       </div>
     </section>
 

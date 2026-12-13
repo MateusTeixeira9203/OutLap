@@ -38,14 +38,6 @@
     }).observe(hero);
   }
 
-  /* Faixa: o botão pausa e continua; a escolha vale até o próximo clique. */
-  const ticker = document.querySelector('.ticker');
-  const tickerToggle = document.querySelector('.ticker-toggle');
-  tickerToggle?.addEventListener('click', () => {
-    const paused = ticker.classList.toggle('is-paused');
-    tickerToggle.setAttribute('aria-label', paused ? 'Continuar a faixa' : 'Pausar a faixa');
-  });
-
   /* Contato: com o número preenchido, o botão desativado vira link para a conversa. */
   const whatsapp = document.querySelector('[data-whatsapp]');
   const digits = WHATSAPP_NUMBER.replace(/\D/g, '');
