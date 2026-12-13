@@ -3,13 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Outlab: software house premium, fora da curva. Automações, sistemas e SaaS, apps, sites e agentes de IA, para poucos clientes que pagam por resultado.">
-  <meta name="theme-color" content="#F7F9EC">
   <title>Outlab · Software fora da curva</title>
+  <meta name="description" content="Outlab: software fora da curva. Automações, sistemas e SaaS, apps, sites e agentes de IA, feitos do zero para a rotina de cada negócio.">
+  <meta name="theme-color" content="#12160B">
+  <!-- Canonical: preencher quando o domínio estiver definido. <link rel="canonical" href="https://DOMINIO/"> -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Outlab">
+  <meta property="og:title" content="Outlab · Software fora da curva">
+  <meta property="og:description" content="Automações, sistemas e SaaS, apps, sites e agentes de IA, feitos do zero para a rotina de cada negócio.">
+  <!-- og:image e og:url: preencher quando houver domínio e a imagem de compartilhamento. -->
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Red+Hat+Mono:wght@500&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Unbounded:wght@700;800&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
   <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/main.js" defer onerror="document.documentElement.classList.remove('js')"></script>
@@ -20,7 +28,7 @@
   <header class="site-header">
     <div class="container nav-shell">
       <a class="brand" href="#inicio" aria-label="Outlab, início">
-        <img src="favicon.svg#claro" alt="" width="28" height="28">
+        <img src="favicon.svg#escuro" alt="" width="28" height="28">
         <span>Outlab</span>
       </a>
       <nav class="main-nav" aria-label="Navegação principal">
@@ -29,7 +37,7 @@
         <a href="#servicos">Serviços</a>
         <a href="#processo">Como trabalhamos</a>
       </nav>
-      <a class="button button-primary button-small nav-cta" href="#contato">Quero conversar</a>
+      <a class="button button-lime button-small nav-cta" href="#contato">Quero conversar</a>
       <details class="menu">
         <summary>Menu</summary>
         <nav aria-label="Menu">
@@ -43,82 +51,49 @@
     </div>
   </header>
 
-  <!-- O traçado: a mesma linha que sai da curva no topo acompanha a página e marca cada seção (só no computador, com movimento). -->
-  <div class="tracado" aria-hidden="true"><span class="tracado-fill"></span><span class="tracado-dot"></span></div>
-
   <main id="conteudo">
-    <section class="hero" id="inicio" aria-labelledby="hero-title" data-lume>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
       <div class="hero-stage">
-      <div class="hero-panel" aria-hidden="true"></div>
-      <svg class="hero-curve" viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMax slice" aria-hidden="true" focusable="false">
-        <g class="curb">
-          <path style="--i:0" d="M800 900A640 640 0 0 1 805.48 816.46L896.69 828.47A548 548 0 0 0 892 900z"/>
-          <path style="--i:1" d="M805.48 816.46A640 640 0 0 1 821.81 734.36L910.67 758.17A548 548 0 0 0 896.69 828.47z"/>
-          <path style="--i:2" d="M821.81 734.36A640 640 0 0 1 848.72 655.08L933.71 690.29A548 548 0 0 0 910.67 758.17z"/>
-          <path style="--i:3" d="M848.72 655.08A640 640 0 0 1 885.74 580L965.42 626A548 548 0 0 0 933.71 690.29z"/>
-          <path style="--i:4" d="M885.74 580A640 640 0 0 1 932.25 510.39L1005.24 566.4A548 548 0 0 0 965.42 626z"/>
-          <path style="--i:5" d="M932.25 510.39A640 640 0 0 1 987.45 447.45L1052.51 512.51A548 548 0 0 0 1005.24 566.4z"/>
-          <path style="--i:6" d="M987.45 447.45A640 640 0 0 1 1050.39 392.25L1106.4 465.24A548 548 0 0 0 1052.51 512.51z"/>
-          <path style="--i:7" d="M1050.39 392.25A640 640 0 0 1 1120 345.74L1166 425.42A548 548 0 0 0 1106.4 465.24z"/>
-          <path style="--i:8" d="M1120 345.74A640 640 0 0 1 1195.08 308.72L1230.29 393.71A548 548 0 0 0 1166 425.42z"/>
-          <path style="--i:9" d="M1195.08 308.72A640 640 0 0 1 1274.36 281.81L1298.17 370.67A548 548 0 0 0 1230.29 393.71z"/>
-          <path style="--i:10" d="M1274.36 281.81A640 640 0 0 1 1356.46 265.48L1368.47 356.69A548 548 0 0 0 1298.17 370.67z"/>
-          <path style="--i:11" d="M1356.46 265.48A640 640 0 0 1 1440 260L1440 352A548 548 0 0 0 1368.47 356.69z"/>
-        </g>
-        <!-- Fora da curva: o traçado de todo mundo segue a curva (tracejado); o da Outlab sai pela tangente (linha limão). -->
-        <g class="escape">
-          <path class="escape-norm" pathLength="1" d="M1100 311.1A680 680 0 0 1 1440 220"/>
-          <path class="escape-edge" pathLength="1" d="M760 900A680 680 0 0 1 1100 311.1L1330 178.2"/>
-          <path class="escape-core" pathLength="1" d="M760 900A680 680 0 0 1 1100 311.1L1330 178.2"/>
-          <circle class="escape-dot" cx="1330" cy="178.2" r="14"/>
-        </g>
-      </svg>
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow hero-eyebrow">SOFTWARE HOUSE PREMIUM</p>
-          <h1 id="hero-title" class="hero-title">Software <span class="hl">fora da curva.</span></h1>
-          <p class="hero-subtitle">Automações, sistemas e SaaS, apps e sites, com IA onde ela faz diferença. Poucos clientes, muita qualidade, para quem paga por resultado, não pelo menor preço.</p>
+        <div class="container hero-copy">
+          <!-- Fora da curva: o título está na pista. Depois do ponto final, a pista faz a curva (com zebra e o tracejado de quem segue o padrão);
+               a linha limão, que é a Outlab, segue reta e sai da tela. O desenho mede em "em", então acompanha o título em qualquer tela. -->
+          <h1 id="hero-title" class="hero-title">Software<br>fora da<br>curva.<span class="track-anchor" aria-hidden="true"><svg class="track" viewBox="-1000 -100 2400 3100" focusable="false">
+            <defs>
+              <linearGradient id="fade-d" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="900"><stop offset="0" stop-color="#232A17"/><stop offset="1" stop-color="#232A17" stop-opacity="0"/></linearGradient>
+              <linearGradient id="fade-m" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="420"><stop offset="0" stop-color="#232A17"/><stop offset="1" stop-color="#232A17" stop-opacity="0"/></linearGradient>
+              <linearGradient id="fade-dash" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="700"><stop offset="0" stop-color="#F7F9EC"/><stop offset="1" stop-color="#F7F9EC" stop-opacity="0"/></linearGradient>
+            </defs>
+            <path class="road" pathLength="1" d="M-1000 30H40A220 220 0 0 1 260 250V3000"/>
+            <g class="curb">
+              <path class="curb-base" d="M40 58A192 192 0 0 1 232 250"/>
+              <path class="curb-stripe" d="M40 58A192 192 0 0 1 232 250"/>
+            </g>
+            <path class="norm" d="M40 30A220 220 0 0 1 260 250V3000"/>
+            <path class="line-glow" pathLength="1" d="M-1000 30H1400"/>
+            <path class="line" pathLength="1" d="M-1000 30H1400"/>
+          </svg></span></h1>
+          <p class="hero-subtitle">Automações, sistemas, apps, sites e agentes de IA, feitos do zero para a rotina do seu negócio.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#contato">Quero conversar</a>
-            <a class="button button-secondary" href="#grid">Ver o grid de largada</a>
+            <a class="button button-lime" href="#contato">Quero conversar</a>
+            <a class="button button-ghost" href="#grid">Ver o grid de largada</a>
           </div>
         </div>
-        <!-- Placa de box: quem está na frente do grid agora. -->
-        <a class="pitboard" href="#grid">
-          <span class="sr-only">No grid de largada: </span>
-          <span class="pb-pos">P1</span>
-          <span class="pb-name">Tilo</span>
-          <span class="pb-flag">Na pista<span class="sr-only">,</span> <span class="pb-note">em piloto com a primeira loja</span></span>
-        </a>
-      </div>
       </div>
 
       <div class="ticker">
         <div class="ticker-window">
           <div class="ticker-track">
             <ul class="ticker-list" aria-label="O que a Outlab faz">
-              <li>Automações</li>
-              <li>Sistemas e SaaS</li>
-              <li>Aplicativos</li>
-              <li>Sites</li>
-              <li>Agentes de IA</li>
-              <li>Atendimento no WhatsApp</li>
-              <li>Integração entre sistemas</li>
-              <li>Painéis de resultado</li>
-              <li>Escopo e preço fechados</li>
-              <li>Poucos clientes, muita qualidade</li>
+              <li>Automações</li><li>Sistemas e SaaS</li><li>Apps</li><li>Sites</li><li>Agentes de IA</li>
             </ul>
             <ul class="ticker-list" aria-hidden="true">
-              <li>Automações</li>
-              <li>Sistemas e SaaS</li>
-              <li>Aplicativos</li>
-              <li>Sites</li>
-              <li>Agentes de IA</li>
-              <li>Atendimento no WhatsApp</li>
-              <li>Integração entre sistemas</li>
-              <li>Painéis de resultado</li>
-              <li>Escopo e preço fechados</li>
-              <li>Poucos clientes, muita qualidade</li>
+              <li>Automações</li><li>Sistemas e SaaS</li><li>Apps</li><li>Sites</li><li>Agentes de IA</li>
+            </ul>
+            <ul class="ticker-list" aria-hidden="true">
+              <li>Automações</li><li>Sistemas e SaaS</li><li>Apps</li><li>Sites</li><li>Agentes de IA</li>
+            </ul>
+            <ul class="ticker-list" aria-hidden="true">
+              <li>Automações</li><li>Sistemas e SaaS</li><li>Apps</li><li>Sites</li><li>Agentes de IA</li>
             </ul>
           </div>
         </div>
@@ -128,47 +103,16 @@
       </div>
     </section>
 
-    <section class="section about" id="quem-somos" aria-labelledby="about-title">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">QUEM SOMOS</p>
-          <h2 id="about-title">A volta de saída, fora da curva.</h2>
-          <p>Outlab vem de out lap, a volta em que o carro deixa o box e ganha a pista. E quer dizer fora da curva: o traçado que escapa do padrão.</p>
-        </div>
-        <ul class="about-list">
-          <li class="reveal">
-            <span class="about-mark" aria-hidden="true"></span>
-            <h3>Do zero, para a sua rotina</h3>
-            <p>Não adaptamos um modelo pronto. Cada solução parte de como o seu negócio funciona.</p>
-          </li>
-          <li class="reveal">
-            <span class="about-mark" aria-hidden="true"></span>
-            <h3>IA onde faz diferença</h3>
-            <p>Usamos IA para construir melhor e dentro da solução quando ela resolve, nunca como enfeite.</p>
-          </li>
-          <li class="reveal">
-            <span class="about-mark" aria-hidden="true"></span>
-            <h3>Poucos clientes, de propósito</h3>
-            <p>Atendemos poucos clientes por vez, para cada projeto ter atenção de verdade.</p>
-          </li>
-        </ul>
+    <section class="section about" id="quem-somos" aria-label="Quem somos">
+      <div class="container about-inner reveal">
+        <h2 class="statement">Outlab vem de <span class="hl">out lap</span>, a volta em que o carro deixa o box e ganha a pista. E de fora da curva: o traçado que escapa do padrão.</h2>
+        <p>Por isso nada sai de um modelo pronto. Cada solução parte de como o seu negócio funciona.</p>
       </div>
     </section>
 
     <section class="section grid" id="grid" aria-labelledby="grid-title">
       <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">GRID DE LARGADA</p>
-          <h2 id="grid-title">Nossos produtos, alinhados para a largada.</h2>
-          <p>Cada produto é um carro no grid. Na pole position, o que recebe toda a nossa atenção agora.</p>
-        </div>
-
-        <ul class="legend reveal" aria-label="O que cada selo quer dizer">
-          <li><span class="flag flag-box">No box</span>em desenvolvimento</li>
-          <li><span class="flag flag-pista">Na pista</span>disponível</li>
-          <li><span class="flag flag-chegada">Bandeira quadriculada</span>lançamento</li>
-        </ul>
-
+        <h2 class="section-title reveal" id="grid-title">Nossos produtos no grid de largada.</h2>
         <ol class="start-grid">
           <li class="slot reveal">
             <p class="slot-pos">P1 <small>pole position</small></p>
@@ -178,35 +122,20 @@
                 <span class="flag flag-pista">Na pista</span>
                 <span class="car-note">em piloto com a primeira loja</span>
               </div>
-              <p class="car-team">Escuderia varejo e atacado</p>
-              <p class="car-desc">Agente de vendas com IA no WhatsApp. Recebe a cliente, entende se é atacado ou varejo, o que ela procura, a cidade, o nome e para quando, e passa a venda para a vendedora.</p>
+              <p class="car-desc">Agente de vendas com IA no WhatsApp. Atende a cliente na hora, entende o que ela procura e passa a venda para a vendedora.</p>
               <a class="text-link" href="#contato">Quero o Tilo na minha loja</a>
             </article>
           </li>
-
           <li class="slot reveal">
             <p class="slot-pos">P2</p>
             <article class="car" aria-labelledby="car-odonto">
               <h3 class="car-logo" id="car-odonto"><img src="img/odonto-ia.svg" alt="" width="88" height="88"><span>Odonto.IA</span></h3>
               <div class="car-tags">
-                <span class="flag flag-pista">Na pista</span>
-                <span class="car-note">só para os usuários atuais</span>
+                <span class="flag flag-closed">Só usuários atuais</span>
               </div>
-              <p class="car-team">Escuderia clínicas odontológicas</p>
-              <p class="car-desc">Gestão de clínica odontológica: agenda, ficha do paciente, orçamento e financeiro.</p>
-              <a class="text-link" href="https://odontoia.app" target="_blank" rel="noopener">Conhecer o Odonto.IA <span aria-hidden="true">↗</span><span class="sr-only"> (abre em nova aba)</span></a>
+              <p class="car-desc">Gestão de clínica odontológica: agenda, ficha do paciente, orçamento e financeiro. Hoje, só para quem já usa.</p>
+              <a class="text-link" href="https://odontoia.app" target="_blank" rel="noopener">Entrar no Odonto.IA <span aria-hidden="true">↗</span><span class="sr-only"> (área dos usuários atuais, abre em nova aba)</span></a>
             </article>
-          </li>
-
-          <li class="slot slot-open reveal">
-            <p class="slot-pos">P3 <small>vaga sob medida</small></p>
-            <div class="car">
-              <div>
-                <h3>Quer construir uma automação, um sistema, um app ou um site?</h3>
-                <p>Cada projeto sob medida larga com escopo e preço fechados e alguém por perto do começo ao fim.</p>
-              </div>
-              <a class="button button-secondary button-small" href="#contato">Quero conversar</a>
-            </div>
           </li>
         </ol>
       </div>
@@ -214,117 +143,39 @@
 
     <section class="section services" id="servicos" aria-labelledby="services-title">
       <div class="container">
-        <div class="section-heading section-heading-light reveal">
-          <p class="eyebrow">O QUE FAZEMOS</p>
-          <h2 id="services-title">Da automação ao SaaS, do app ao site.</h2>
-          <p>Cada solução sai da sua rotina, não de uma lista pronta.</p>
-        </div>
-        <div class="services-grid">
-          <article class="service-card reveal" data-lume>
-            <p class="service-kind">AUTOMAÇÕES</p>
-            <h3>Menos trabalho repetido</h3>
-            <p class="service-problem">Alguém copia o mesmo dado de um lugar para outro, todo dia.</p>
-            <p class="service-result"><span aria-hidden="true">→</span> Automações que fazem a tarefa repetida sozinhas e ligam os sistemas que você já usa.</p>
-            <span class="service-line" aria-hidden="true"></span>
-          </article>
-          <article class="service-card reveal" data-lume>
-            <p class="service-kind">SISTEMAS E SAAS</p>
-            <h3>Saia da planilha</h3>
-            <p class="service-problem">A operação cresceu e ainda roda em planilha, caderno e mensagem.</p>
-            <p class="service-result"><span aria-hidden="true">→</span> Um sistema sob medida, como um de gestão para pecuária, ou um SaaS pronto para vender a outras empresas.</p>
-            <span class="service-line" aria-hidden="true"></span>
-          </article>
-          <article class="service-card reveal" data-lume>
-            <p class="service-kind">APPS</p>
-            <h3>Um app na mão de quem usa</h3>
-            <p class="service-problem">A equipe ou o cliente precisa resolver na rua, e o que existe só funciona no computador.</p>
-            <p class="service-result"><span aria-hidden="true">→</span> Um aplicativo simples de usar, feito para o celular de quem está na rotina.</p>
-            <span class="service-line" aria-hidden="true"></span>
-          </article>
-          <article class="service-card reveal" data-lume>
-            <p class="service-kind">SITES</p>
-            <h3>Seja encontrado</h3>
-            <p class="service-problem">Quem procura o que você faz não acha o seu negócio, ou não entende o que ele oferece.</p>
-            <p class="service-result"><span aria-hidden="true">→</span> Um site que mostra o que você faz e chama para a conversa.</p>
-            <span class="service-line" aria-hidden="true"></span>
-          </article>
-          <article class="service-card reveal" data-lume>
-            <p class="service-kind">AGENTES DE IA</p>
-            <h3>Pare de perder venda no WhatsApp</h3>
-            <p class="service-problem">A cliente chama, ninguém responde na hora, e ela compra de outro.</p>
-            <p class="service-result"><span aria-hidden="true">→</span> Um agente de IA que responde na hora, entende o que ela quer e entrega a venda para a sua equipe fechar.</p>
-            <span class="service-line" aria-hidden="true"></span>
-          </article>
-          <article class="service-card reveal" data-lume>
-            <p class="service-kind">PAINÉIS</p>
-            <h3>Decida com números</h3>
-            <p class="service-problem">Para saber como foi o mês, é preciso juntar tudo na mão.</p>
-            <p class="service-result"><span aria-hidden="true">→</span> Painéis e relatórios que se montam sozinhos.</p>
-            <span class="service-line" aria-hidden="true"></span>
-          </article>
-        </div>
+        <h2 class="section-title reveal" id="services-title">Da automação ao SaaS, do app ao site.</h2>
+        <ul class="service-list reveal">
+          <li><h3>Automações</h3><p>O trabalho repetido, feito sozinho.</p></li>
+          <li><h3>Sistemas e SaaS</h3><p>A operação fora da planilha.</p></li>
+          <li><h3>Apps</h3><p>Na mão de quem está na rotina.</p></li>
+          <li><h3>Sites</h3><p>Para ser encontrado e chamado.</p></li>
+          <li><h3>Agentes de IA</h3><p>Atendimento que não deixa a venda escapar.</p></li>
+        </ul>
         <div class="support-card reveal">
-          <div><p class="eyebrow">PIT STOP</p><h3>Acompanhamento</h3></div>
-          <p>Suporte, ajustes, melhorias e adicionais em paradas rápidas, sem tirar a solução da pista.</p>
+          <h3>Pit stop</h3>
+          <p>Suporte, ajustes e melhorias em paradas rápidas, sem tirar a solução da pista.</p>
           <img class="pit-symbol" src="favicon.svg#claro" alt="" width="52" height="52">
         </div>
       </div>
     </section>
 
-    <section class="section process" id="processo" aria-labelledby="process-title" data-lume>
+    <section class="section process" id="processo" aria-labelledby="process-title">
       <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">COMO TRABALHAMOS</p>
-          <h2 id="process-title">Juntos, em cada volta.</h2>
-          <p>Uma volta em quatro trechos. Depois da entrega, ela recomeça.</p>
-        </div>
+        <h2 class="section-title reveal" id="process-title">Juntos, em cada volta.</h2>
         <ol class="process-list reveal">
-          <li><span>01</span><div><h3>Diagnóstico</h3><p>Entendemos a sua rotina e o que resolver primeiro. Se não fizer sentido construir, dizemos.</p></div></li>
-          <li><span>02</span><div><h3>Proposta</h3><p>Você recebe uma proposta com escopo e preço fechado, e com o resultado que vamos medir.</p></div></li>
-          <li><span>03</span><div><h3>Construção</h3><p>Construímos com você por perto, em entregas curtas.</p></div></li>
-          <li><span>04</span><div><h3>Depois da entrega</h3><p>Medimos o resultado e seguimos ajustando, com a solução já na rotina.</p></div></li>
+          <li><span>01</span><div><h3>Diagnóstico</h3><p>Entendemos a sua rotina. Se não fizer sentido construir, dizemos.</p></div></li>
+          <li><span>02</span><div><h3>Proposta</h3><p>Escopo e preço fechados, com o resultado que vamos medir.</p></div></li>
+          <li><span>03</span><div><h3>Construção</h3><p>Entregas curtas, com você por perto.</p></div></li>
+          <li><span>04</span><div><h3>Nova volta <svg class="lap-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v4.5h-4.5"/></svg></h3><p>Medimos, ajustamos e a volta recomeça.</p></div></li>
         </ol>
-        <p class="lap-note reveal">
-          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v4.5h-4.5"/></svg>
-          E a volta recomeça: medimos, ajustamos e seguimos juntos.
-        </p>
       </div>
     </section>
 
-    <section class="section fit" aria-labelledby="fit-title">
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">POUCOS CLIENTES, MUITA QUALIDADE</p>
-          <h2 id="fit-title">Escolhemos com quem largamos.</h2>
-          <p>Atendemos poucos clientes por vez. É assim que cada projeto recebe atenção de verdade.</p>
-        </div>
-        <div class="fit-grid">
-          <div class="fit-card fit-yes reveal">
-            <h3>É para você se</h3>
-            <ul>
-              <li>Você paga por resultado, não pelo menor preço.</li>
-              <li>Quer uma solução feita para a sua rotina, não uma adaptação.</li>
-              <li>Quer alguém por perto depois da entrega, não só até ela.</li>
-            </ul>
-          </div>
-          <div class="fit-card fit-no reveal">
-            <h3>Não é para você se</h3>
-            <ul>
-              <li>Você procura o orçamento mais barato.</li>
-              <li>Quer copiar um modelo pronto sem pensar na sua rotina.</li>
-              <li>Precisa de tudo pronto sem uma conversa antes.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="contato" aria-labelledby="contact-title" data-lume>
+    <section class="contact" id="contato" aria-labelledby="contact-title">
       <div class="container contact-inner reveal">
         <img class="contact-symbol" src="favicon.svg#escuro" alt="" width="74" height="74">
-        <p class="eyebrow">VAMOS CONVERSAR</p>
         <h2 id="contact-title">Vamos tirar o seu projeto do box?</h2>
-        <p>Conte o que você quer automatizar, construir ou melhorar. Atendemos poucos clientes por vez, então cada conversa tem atenção.</p>
+        <p>Conte o que você quer construir ou melhorar. Atendemos poucos clientes por vez, então cada conversa tem atenção.</p>
         <button class="button button-large button-unavailable" type="button" disabled data-whatsapp>WhatsApp em breve</button>
         <a class="privacy-link" href="privacidade.html">Política de privacidade</a>
       </div>
@@ -337,8 +188,7 @@
         <img src="favicon.svg#escuro" alt="" width="28" height="28">
         <span>Outlab</span>
       </a>
-      <p>Software fora da curva: automações, sistemas, apps, sites e agentes de IA.</p>
-      <a href="#grid">Ver o grid de largada</a>
+      <p>Software fora da curva.</p>
     </div>
   </footer>
 </body>
