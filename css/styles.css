@@ -163,6 +163,8 @@ img, svg { display: block; }
 .site-footer { padding-block: 24px; background: var(--ink); color: var(--bone); border-top: 1px solid var(--olive); }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 28px; }
 .footer-inner p { font-size: 14px; }
+.footer-inner .footer-legal { font-size: 12px; letter-spacing: .02em; color: var(--sand); }
+.footer-legal span { white-space: nowrap; }
 
 .privacy-page { min-height: 100vh; }
 .simple-header { padding-block: 20px; border-bottom: 1px solid var(--sand); }
