@@ -35,9 +35,49 @@
   /* Botão do menu: só aparece depois que o topo (com a faixa) sai inteiro da tela. */
   const header = document.querySelector('.site-header');
   const hero = document.querySelector('.hero');
+  const rail = document.querySelector('.tracado');
   if (header && hero && hasObserver) {
-    new IntersectionObserver((entries) => header.classList.toggle('is-past', !entries.at(-1).isIntersecting))
-      .observe(hero);
+    new IntersectionObserver((entries) => {
+      const past = !entries.at(-1).isIntersecting;
+      header.classList.toggle('is-past', past);
+      rail?.classList.toggle('is-on', past);
+    }).observe(hero);
+  }
+
+  /* O traçado: o quanto da página já foi percorrido, com uma marca por seção (só no computador, com movimento). */
+  const railMedia = window.matchMedia('(min-width: 1201px) and (prefers-reduced-motion: no-preference)');
+  const railSections = [...document.querySelectorAll('main > section:not(.hero)')];
+  let railTicks = [];
+  let railFrame = 0;
+  const railMax = () => Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+  const paintRail = () => {
+    railFrame = 0;
+    const p = Math.min(1, Math.max(0, window.scrollY / railMax()));
+    rail.style.setProperty('--p', p.toFixed(4));
+    railTicks.forEach((tick) => tick.classList.toggle('is-passed', Number(tick.dataset.t) <= p + 0.001));
+  };
+  const measureRail = () => {
+    if (!rail || !railMedia.matches) return;
+    const max = railMax();
+    if (!railTicks.length) {
+      railTicks = railSections.map(() => rail.appendChild(document.createElement('i')));
+      railTicks.forEach((tick) => { tick.className = 'tracado-tick'; });
+    }
+    railSections.forEach((section, index) => {
+      const t = Math.min(1, section.offsetTop / max);
+      railTicks[index].dataset.t = t;
+      railTicks[index].style.setProperty('--t', t.toFixed(4));
+    });
+    paintRail();
+  };
+  if (rail) {
+    window.addEventListener('scroll', () => {
+      if (railMedia.matches && !railFrame) railFrame = window.requestAnimationFrame(paintRail);
+    }, { passive: true });
+    window.addEventListener('resize', measureRail);
+    window.addEventListener('load', measureRail);
+    railMedia.addEventListener('change', measureRail);
+    measureRail();
   }
 
   /* Faixa: o botão pausa e continua; a escolha vale até o próximo clique. */
