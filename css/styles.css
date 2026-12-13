@@ -1,4 +1,7 @@
 /* Identidade M2 Equilíbrio da Outlab (v6: topo escuro, menos é mais) */
+/* Fontes no próprio site (latin, variáveis, licença OFL em fonts/): sem ida ao Google e com preload no index. */
+@font-face { font-family: "Figtree"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("../fonts/figtree-latin.woff2") format("woff2"); }
+@font-face { font-family: "Unbounded"; font-style: normal; font-weight: 700 800; font-display: swap; src: url("../fonts/unbounded-latin.woff2") format("woff2"); }
 :root {
   color-scheme: light;
   --bone: #F7F9EC;
