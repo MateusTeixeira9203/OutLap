@@ -1,7 +1,7 @@
 (() => {
   /* Número do WhatsApp com país e DDD (ex.: 55 + DDD + número). Vazio: o botão fica "WhatsApp em breve". */
   const WHATSAPP_NUMBER = '';
-  const WHATSAPP_MESSAGE = 'Olá! Vim pelo site da Outlap e quero conversar sobre um projeto.';
+  const WHATSAPP_MESSAGE = 'Olá! Vim pelo site da Outlab e quero conversar sobre um projeto.';
 
   const still = window.matchMedia('(prefers-reduced-motion: reduce)');
   const mouse = window.matchMedia('(hover: hover) and (pointer: fine)');
